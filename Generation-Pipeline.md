@@ -9,7 +9,7 @@
 5. Prefer stepwise motion and small leaps.
 6. End on the tonic.
 7. Validate the piece.
-8. Export JSON, MusicXML, and MIDI.
+8. Export PDF, JSON, MusicXML, and MIDI.
 
 ## Difficulty Constraints
 

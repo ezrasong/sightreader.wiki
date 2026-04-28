@@ -4,14 +4,14 @@ SightReader AI generates fresh symbolic music for sight-reading practice. The pr
 
 ## Pages
 
-- [Project Overview](Project-Overview.md)
-- [Architecture](Architecture.md)
-- [Generation Pipeline](Generation-Pipeline.md)
-- [Training Plan](Training-Plan.md)
-- [Data and Licensing](Data-and-Licensing.md)
-- [Evaluation](Evaluation.md)
-- [Development](Development.md)
-- [Roadmap](Roadmap.md)
+- [[Project Overview]]
+- [[Architecture]]
+- [[Generation Pipeline]]
+- [[Training Plan]]
+- [[Data and Licensing]]
+- [[Evaluation]]
+- [[Development]]
+- [[Roadmap]]
 
 ## Current Status
 
